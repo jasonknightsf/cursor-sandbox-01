@@ -1,0 +1,12 @@
+/* Custom styles for ThoughtSpot Liveboard - change yellow bars to red */
+.ts-embed-container iframe {
+  /* Note: Direct iframe styling is limited due to CORS, 
+     but we'll try to apply styles via JavaScript */
+}
+
+/* Global styles that might apply */
+[data-testid*="bar"],
+[class*="bar-chart"],
+[class*="visualization"] {
+  /* Fallback styling */
+}
